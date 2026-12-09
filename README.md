@@ -1,2 +1,3 @@
-# rt-studio-art-tatuagens-e-piercing-07d7f2
-Estúdio de tatuagem em Centro, Rio Claro - site oficial
+# RT Studio Art Tatuagens e Piercing
+
+Site gerado com dados publicos do Google Maps. Layout: Estúdio de tatuagem.
